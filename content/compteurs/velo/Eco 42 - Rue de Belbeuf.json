@@ -1,0 +1,16 @@
+{
+    "name": "Eco 42 - Rue de Belbeuf",
+    "description": "",
+    "arrondissement": "Franqueville-Saint-Pierre",
+    "coordinates": [
+        1.1653399,
+        49.4011967
+    ],
+    "lines": [],
+    "counts": [
+        {
+            "month": "2026-11-01",
+            "count": 1666
+        }
+    ]
+}

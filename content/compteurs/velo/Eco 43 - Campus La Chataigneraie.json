@@ -1,0 +1,16 @@
+{
+    "name": "Eco 43 - Campus La Chataigneraie",
+    "description": "",
+    "arrondissement": "Le Mesnil-Esnard",
+    "coordinates": [
+        1.1497936,
+        49.41445634
+    ],
+    "lines": [],
+    "counts": [
+        {
+            "month": "2026-11-01",
+            "count": 1839
+        }
+    ]
+}
