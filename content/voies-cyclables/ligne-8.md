@@ -73,13 +73,10 @@ Il existe cependant un projet d'aménagement de ce tronçon long de 3,5km, mais 
 
 Au niveau du giratoire marquant l'intersection entre la route de Paris (RD 6014) et la route départementale RD 138, une branche de l'itinéraire :line-link{line=8} prend la direction de Saint-Léger-du-Bourg-Denis en empruntant la RD 138. L'aménagement prend la forme d'une piste cyclable bidirectionnelle entre le giratoire de la RD 6014 et le chemin de Rouen.
 
-::banner{type="wip"}
-Les travaux de création de la piste bilatérale ont cours actuellement sur la route départementale 138 entre l'intersection avec le chemin de Rouen et l'ancienne route de Darnétal (côte de Waddington).
-::
 
 ### Liaison Mesnil-Esnard - Saint-Léger-du-Bourg-Denis
 
-A la sortie de l'agglomération du Mesnil-Esnard, l'itinéraire :line-link{line=8} emprunte l'ancienne route de Darnétal appelée côte de Waddington puis rejoint la route de Darnétal (RD 138) en entrée d'agglomération de Saint-Léger-du-Bourg-Denis. Ce tronçon utilise une ancienne route actuellement coupée à la circulation des véhicules motorisées. En l'état, il s'agit d'un tronçon tout à fait propice à la pratique cyclable. Il existe un projet de requalification de ce tronçon en voie-verte.
+A la sortie de l'agglomération du Mesnil-Esnard, l'itinéraire :line-link{line=8} emprunte l'ancienne route de Darnétal appelée côte de Waddington puis rejoint la route de Darnétal (RD 138) en entrée d'agglomération de Saint-Léger-du-Bourg-Denis. Ce tronçon utilise une ancienne route actuellement coupée à la circulation des véhicules motorisées. En l'état, il s'agit d'un tronçon tout à fait propice à la pratique cyclable. 
 
 ::content-image
 ---
@@ -93,8 +90,5 @@ Le tronçon précédent débouche sur la rue du Mesnil-Esnard à Saint-Léger-du
 
 ### Saint-Léger-du-Bourg-Denis
 
-L'itinéraire se poursuit ensuite à travers Saint-Léger-du-Bourg-Denis le long de la rue Sainte-Marguerite (RD 138) jusqu'au giratoire marquant l'intersection avec la route de Lyons (RD 42). Cette branche de l'itinéraire :line-link{line=8} se termine sur cette intersection. Elle se connecte à cet endroit avec l'itinéraire :line-link{line=9}. S'il n'existe actuellement pas d'aménagement cyclable dans Saint-Léger-du-Bourg-Denis le long de la RD 138, il existe un projet d'implantation d'une piste cyclable bidirectionnelle sur ce tronçon.
+L'itinéraire se poursuit ensuite à travers Saint-Léger-du-Bourg-Denis le long de la rue Sainte-Marguerite (RD 138) jusqu'au giratoire marquant l'intersection avec la route de Lyons (RD 42). Cette branche de l'itinéraire :line-link{line=8} se termine sur cette intersection. Elle se connecte à cet endroit avec l'itinéraire :line-link{line=9}. L'aménagement cyclable est à cet endroit implanté sous la forme d'une piste bidirectionnelle.
 
-::banner{type="wip"}
-Les travaux de création de l'itinéraire cyclable ont court actuellement sur la RD 138 entre l'intersection avec la route du Mesnil-Esnard et la connexion avec la route de Lyons (RD 42).
-::

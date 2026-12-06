@@ -43,10 +43,10 @@
       "properties": {
         "line": 8,
         "name": "rue Saint-Marguerite nord",
-        "status": "wip",
-        "type": "aucun",
+        "status": "done",
+        "type": "bidirectionnelle",
         "link": "/revmrn-8#saint-léger-du-bourg-denis",
-        "quality": "unsatisfactory"
+        "quality": "satisfactory"
       }
     },
     {
@@ -75,10 +75,10 @@
       "properties": {
         "line": 8,
         "name": "rue Saint-Marguerite sud",
-        "status": "wip",
-        "type": "aucun",
+        "status": "done",
+        "type": "bidirectionnelle",
         "link": "/revmrn-8#saint-léger-du-bourg-denis",
-        "quality": "unsatisfactory"
+        "quality": "satisfactory"
       }
     },
     {
@@ -271,10 +271,10 @@
       "properties": {
         "line": 8,
         "name": "route de Darnétal ouest",
-        "status": "wip",
-        "type": "aucun",
+        "status": "done",
+        "type": "bidirectionnelle",
         "link": "/revmrn-8#liaison-mesnil-esnard-saint-léger-du-bourg-denis",
-        "quality": "unsatisfactory"
+        "quality": "satisfactory"
       }
     },
     {
