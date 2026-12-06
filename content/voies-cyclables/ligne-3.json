@@ -1,1458 +1,1430 @@
 {
-    "type": "FeatureCollection",
-    "features": [
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.088761,
-                        49.439056
-                    ],
-                    [
-                        1.08744,
-                        49.436976
-                    ],
-                    [
-                        1.087266,
-                        49.437004
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Pont jeanne d'Arc",
-                "status": "postponed",
-                "type": "bandes-cyclables",
-                "link": "/revmrn-3#pont-jeanne-darc",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.087307,
-                        49.436991
-                    ],
-                    [
-                        1.087184,
-                        49.436788
-                    ],
-                    [
-                        1.0872,
-                        49.436625
-                    ],
-                    [
-                        1.086485,
-                        49.435427
-                    ],
-                    [
-                        1.086354,
-                        49.435454
-                    ],
-                    [
-                        1.086129,
-                        49.435189
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue Jacques Cartier",
-                "status": "postponed",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.086122,
-                        49.435185
-                    ],
-                    [
-                        1.086073,
-                        49.435103
-                    ],
-                    [
-                        1.086106,
-                        49.435009
-                    ],
-                    [
-                        1.085835,
-                        49.434679
-                    ],
-                    [
-                        1.085622,
-                        49.434323
-                    ],
-                    [
-                        1.084873,
-                        49.433123
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue de Bretagne Nord",
-                "status": "postponed",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.084876,
-                        49.433121
-                    ],
-                    [
-                        1.084728,
-                        49.432904
-                    ],
-                    [
-                        1.08428,
-                        49.432498
-                    ],
-                    [
-                        1.08357,
-                        49.432093
-                    ],
-                    [
-                        1.082792,
-                        49.431809
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue de Bretagne Centre",
-                "status": "done",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.08279,
-                        49.43181
-                    ],
-                    [
-                        1.082022,
-                        49.431598
-                    ],
-                    [
-                        1.081316,
-                        49.431416
-                    ],
-                    [
-                        1.081126,
-                        49.431347
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue de Bretagne Sud-Nord",
-                "status": "planned",
-                "type": "aucun",
-                "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.081341,
-                        49.430986
-                    ],
-                    [
-                        1.080508,
-                        49.430813
-                    ],
-                    [
-                        1.079451,
-                        49.430535
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue de Bretagne Sud-Sud",
-                "status": "planned",
-                "type": "zone-de-rencontre",
-                "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.079412,
-                        49.430529
-                    ],
-                    [
-                        1.079284,
-                        49.430473
-                    ],
-                    [
-                        1.078744,
-                        49.430335
-                    ],
-                    [
-                        1.078668,
-                        49.430402
-                    ],
-                    [
-                        1.078561,
-                        49.430503
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rond-Point des Harkis",
-                "status": "done",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.078539,
-                        49.430503
-                    ],
-                    [
-                        1.070581,
-                        49.428533
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue de Caen",
-                "status": "planned",
-                "type": "bandes-cyclables",
-                "link": "/revmrn-3#avenue-de-caen",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.070481,
-                        49.428534
-                    ],
-                    [
-                        1.070264,
-                        49.428573
-                    ],
-                    [
-                        1.059828,
-                        49.426051
-                    ],
-                    [
-                        1.059593,
-                        49.426017
-                    ],
-                    [
-                        1.059176,
-                        49.425938
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue Jean Jaurès Est",
-                "status": "done",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#avenue-jean-jaurès",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.059149,
-                        49.425927
-                    ],
-                    [
-                        1.0576,
-                        49.425536
-                    ],
-                    [
-                        1.056111,
-                        49.425154
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue Jean Jaurès Ouest",
-                "status": "planned",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#avenue-jean-jaurès",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.056104,
-                        49.425152
-                    ],
-                    [
-                        1.055672,
-                        49.424856
-                    ],
-                    [
-                        1.054683,
-                        49.423903
-                    ],
-                    [
-                        1.052546,
-                        49.421903
-                    ],
-                    [
-                        1.052029,
-                        49.421517
-                    ],
-                    [
-                        1.051879,
-                        49.421451
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue des Alliés",
-                "status": "planned",
-                "type": "bandes-cyclables",
-                "link": "/revmrn-3#avenue-des-alliés",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.051837,
-                        49.421427
-                    ],
-                    [
-                        1.051654,
-                        49.421223
-                    ],
-                    [
-                        1.051254,
-                        49.420997
-                    ],
-                    [
-                        1.050837,
-                        49.421127
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rond-Point des Alliés",
-                "status": "planned",
-                "type": "aucun",
-                "link": "/revmrn-3#avenue-des-alliés",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.050763,
-                        49.42113
-                    ],
-                    [
-                        1.049537,
-                        49.419914
-                    ],
-                    [
-                        1.048485,
-                        49.419032
-                    ],
-                    [
-                        1.046885,
-                        49.417522
-                    ],
-                    [
-                        1.043987,
-                        49.415054
-                    ],
-                    [
-                        1.043978,
-                        49.414827
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rue Gay-Lussac",
-                "status": "planned",
-                "type": "aucun",
-                "link": "/revmrn-3#avenue-gay-lussac",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.04395,
-                        49.414808
-                    ],
-                    [
-                        1.043638,
-                        49.414758
-                    ],
-                    [
-                        1.043474,
-                        49.414566
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rond-Point Brossolette Nord-Ouest",
-                "status": "planned",
-                "type": "bandes-cyclables",
-                "link": "/revmrn-3#avenue-gay-lussac",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.043485,
-                        49.414555
-                    ],
-                    [
-                        1.04348,
-                        49.414327
-                    ],
-                    [
-                        1.043989,
-                        49.414021
-                    ],
-                    [
-                        1.044289,
-                        49.414007
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rond-Point Brossolette Sud-Ouest",
-                "status": "planned",
-                "type": "bandes-cyclables",
-                "link": "/revmrn-3#avenue-gay-lussac",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.044306,
-                        49.414014
-                    ],
-                    [
-                        1.044563,
-                        49.414096
-                    ],
-                    [
-                        1.044809,
-                        49.414292
-                    ],
-                    [
-                        1.044782,
-                        49.414494
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rond-Point Brossolette Sud-Est",
-                "status": "planned",
-                "type": "bandes-cyclables",
-                "link": "/revmrn-3#avenue-gay-lussac",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.044787,
-                        49.414498
-                    ],
-                    [
-                        1.044662,
-                        49.414683
-                    ],
-                    [
-                        1.044224,
-                        49.414858
-                    ],
-                    [
-                        1.043989,
-                        49.414826
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rond-Point Brossolette Nord-Est",
-                "status": "planned",
-                "type": "bandes-cyclables",
-                "link": "/revmrn-3#avenue-gay-lussac",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.044254,
-                        49.413969
-                    ],
-                    [
-                        1.044164,
-                        49.413809
-                    ],
-                    [
-                        1.041615,
-                        49.411444
-                    ],
-                    [
-                        1.039481,
-                        49.409474
-                    ],
-                    [
-                        1.038756,
-                        49.408414
-                    ],
-                    [
-                        1.038912,
-                        49.408052
-                    ],
-                    [
-                        1.038549,
-                        49.407833
-                    ],
-                    [
-                        1.038278,
-                        49.407883
-                    ],
-                    [
-                        1.03763,
-                        49.407462
-                    ],
-                    [
-                        1.036918,
-                        49.406696
-                    ],
-                    [
-                        1.035169,
-                        49.404344
-                    ],
-                    [
-                        1.034897,
-                        49.404159
-                    ],
-                    [
-                        1.033694,
-                        49.402399
-                    ],
-                    [
-                        1.033668,
-                        49.401591
-                    ],
-                    [
-                        1.034448,
-                        49.399787
-                    ],
-                    [
-                        1.033006,
-                        49.399273
-                    ],
-                    [
-                        1.031363,
-                        49.398979
-                    ],
-                    [
-                        1.030858,
-                        49.3986
-                    ],
-                    [
-                        1.031492,
-                        49.397312
-                    ],
-                    [
-                        1.031414,
-                        49.396983
-                    ],
-                    [
-                        1.031026,
-                        49.396571
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Sud III",
-                "status": "done",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#avenue-du-général-leclerc-sud-3",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.030787,
-                        49.396596
-                    ],
-                    [
-                        1.029014,
-                        49.397578
-                    ],
-                    [
-                        1.027917,
-                        49.397887
-                    ],
-                    [
-                        1.027259,
-                        49.398344
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rue de la Voute",
-                "status": "postponed",
-                "type": "aucun",
-                "link": "/revmrn-3#traversée-de-petit-couronne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.027163,
-                        49.398371
-                    ],
-                    [
-                        1.025669,
-                        49.396815
-                    ],
-                    [
-                        1.024414,
-                        49.39552
-                    ],
-                    [
-                        1.023585,
-                        49.394038
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rue Aristide Briand Nord",
-                "status": "postponed",
-                "type": "aucun",
-                "link": "/revmrn-3#traversée-de-petit-couronne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.023627,
-                        49.393983
-                    ],
-                    [
-                        1.022278,
-                        49.394349
-                    ],
-                    [
-                        1.021409,
-                        49.392759
-                    ],
-                    [
-                        1.02058,
-                        49.390938
-                    ],
-                    [
-                        1.019923,
-                        49.389613
-                    ],
-                    [
-                        1.019098,
-                        49.388374
-                    ],
-                    [
-                        1.018859,
-                        49.387587
-                    ],
-                    [
-                        1.018507,
-                        49.387038
-                    ],
-                    [
-                        1.018325,
-                        49.386324
-                    ],
-                    [
-                        1.016933,
-                        49.385438
-                    ],
-                    [
-                        1.016062,
-                        49.383846
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Chemin Petit-Couronne",
-                "status": "postponed",
-                "type": "aucun",
-                "link": "/revmrn-3#traversée-de-petit-couronne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.016082,
-                        49.383833
-                    ],
-                    [
-                        1.019238,
-                        49.383227
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Boulevard Cordonnier",
-                "status": "postponed",
-                "type": "aucun",
-                "link": "/revmrn-3#traversée-de-petit-couronne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.019201,
-                        49.383208
-                    ],
-                    [
-                        1.014258,
-                        49.370966
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Port de Rouen",
-                "status": "done",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#liaison-petit-couronne-grand-couronne",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.014235,
-                        49.370956
-                    ],
-                    [
-                        1.014172,
-                        49.370906
-                    ],
-                    [
-                        1.015,
-                        49.370507
-                    ],
-                    [
-                        1.015878,
-                        49.37033
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rue Sonopa",
-                "status": "done",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#liaison-petit-couronne-grand-couronne",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.015875,
-                        49.370315
-                    ],
-                    [
-                        1.015493,
-                        49.369352
-                    ],
-                    [
-                        1.015191,
-                        49.368567
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rue Aristide Briand Sud",
-                "status": "planned",
-                "type": "bidirectionnelle",
-                "link": "/revmrn-3#traversée-de-grand-couronne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.015187,
-                        49.368556
-                    ],
-                    [
-                        1.013991,
-                        49.365656
-                    ],
-                    [
-                        1.013633,
-                        49.364766
-                    ],
-                    [
-                        1.013544,
-                        49.364279
-                    ],
-                    [
-                        1.013317,
-                        49.363933
-                    ],
-                    [
-                        1.012694,
-                        49.36246
-                    ],
-                    [
-                        1.012362,
-                        49.361705
-                    ],
-                    [
-                        1.012196,
-                        49.361583
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue du Général Leclerc",
-                "status": "planned",
-                "type": "aucun",
-                "link": "/revmrn-3#traversée-de-grand-couronne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.012189,
-                        49.361581
-                    ],
-                    [
-                        1.010188,
-                        49.359629
-                    ],
-                    [
-                        1.009747,
-                        49.35899
-                    ],
-                    [
-                        1.009028,
-                        49.358219
-                    ],
-                    [
-                        1.00884,
-                        49.358067
-                    ],
-                    [
-                        1.008007,
-                        49.357136
-                    ],
-                    [
-                        1.007141,
-                        49.356158
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Rue Georges Clémenceau",
-                "status": "postponed",
-                "type": "aucun",
-                "link": "/revmrn-3#traversée-de-grand-couronne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.007013,
-                        49.356092
-                    ],
-                    [
-                        1.003713,
-                        49.354316
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 3,
-                "name": "Avenue Jean Jaurès",
-                "status": "postponed",
-                "type": "aucun",
-                "link": "/revmrn-3#traversée-de-grand-couronne",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.003526,
-                        49.354349
-                    ],
-                    [
-                        1.003203,
-                        49.355012
-                    ],
-                    [
-                        1.002894,
-                        49.355149
-                    ],
-                    [
-                        1.001559,
-                        49.355918
-                    ]
-                ]
-            },
-            "properties": {
-                "name": "Boulevard du Rouvray",
-                "line": 3,
-                "status": "done",
-                "type": "bilaterale",
-                "link": "/revmrn-3#traversée-de-grand-couronne",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.001382,
-                        49.355826
-                    ],
-                    [
-                        1.001136,
-                        49.355506
-                    ],
-                    [
-                        1.000686,
-                        49.35497
-                    ],
-                    [
-                        1.000131,
-                        49.353945
-                    ],
-                    [
-                        0.998844,
-                        49.352685
-                    ],
-                    [
-                        0.99661,
-                        49.351486
-                    ],
-                    [
-                        0.993653,
-                        49.349647
-                    ],
-                    [
-                        0.993112,
-                        49.349221
-                    ],
-                    [
-                        0.992191,
-                        49.348777
-                    ]
-                ]
-            },
-            "properties": {
-                "name": "Rue de Bas",
-                "line": 3,
-                "status": "done",
-                "type": "voie-verte",
-                "link": "/revmrn-3#traversée-de-grand-couronne",
-                "quality": "satisfactory"
-            },
-            "id": 1
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        0.992191,
-                        49.348782
-                    ],
-                    [
-                        0.990364,
-                        49.350187
-                    ]
-                ]
-            },
-            "properties": {
-                "link": "/revmrn-3#traversée-de-grand-couronne",
-                "name": "Boulevard du Fossé Blondel",
-                "line": 3,
-                "status": "done",
-                "type": "voie-verte",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        0.990329,
-                        49.350182
-                    ],
-                    [
-                        0.989999,
-                        49.350196
-                    ],
-                    [
-                        0.989873,
-                        49.350004
-                    ],
-                    [
-                        0.989549,
-                        49.349839
-                    ],
-                    [
-                        0.989156,
-                        49.349107
-                    ],
-                    [
-                        0.98853,
-                        49.348658
-                    ],
-                    [
-                        0.984384,
-                        49.346383
-                    ],
-                    [
-                        0.983935,
-                        49.346246
-                    ],
-                    [
-                        0.979323,
-                        49.345436
-                    ],
-                    [
-                        0.979154,
-                        49.345285
-                    ]
-                ]
-            },
-            "properties": {
-                "link": "/revmrn-3#traversée-de-grand-couronne",
-                "name": "Boulevard du Grand Aulnay",
-                "line": 3,
-                "status": "done",
-                "type": "voie-verte",
-                "quality": "satisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        0.97857,
-                        49.345089
-                    ],
-                    [
-                        0.978609,
-                        49.345023
-                    ],
-                    [
-                        0.978921,
-                        49.344922
-                    ],
-                    [
-                        0.979023,
-                        49.344755
-                    ],
-                    [
-                        0.979135,
-                        49.344467
-                    ],
-                    [
-                        0.979145,
-                        49.344287
-                    ],
-                    [
-                        0.979089,
-                        49.344172
-                    ],
-                    [
-                        0.978935,
-                        49.344012
-                    ],
-                    [
-                        0.978756,
-                        49.343951
-                    ],
-                    [
-                        0.974672,
-                        49.343242
-                    ],
-                    [
-                        0.972489,
-                        49.343182
-                    ],
-                    [
-                        0.970479,
-                        49.343345
-                    ],
-                    [
-                        0.969939,
-                        49.343306
-                    ],
-                    [
-                        0.966371,
-                        49.342945
-                    ],
-                    [
-                        0.963322,
-                        49.342675
-                    ],
-                    [
-                        0.961722,
-                        49.342654
-                    ],
-                    [
-                        0.959709,
-                        49.34258
-                    ]
-                ]
-            },
-            "properties": {
-                "link": "/revmrn-3#traversée-de-moulineaux",
-                "name": "Moulineaux Est",
-                "line": 3,
-                "status": "postponed",
-                "type": "voie-verte",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        0.959693,
-                        49.342573
-                    ],
-                    [
-                        0.958487,
-                        49.342741
-                    ],
-                    [
-                        0.955463,
-                        49.343403
-                    ],
-                    [
-                        0.955253,
-                        49.343434
-                    ],
-                    [
-                        0.955369,
-                        49.343927
-                    ],
-                    [
-                        0.955172,
-                        49.343969
-                    ],
-                    [
-                        0.954758,
-                        49.343983
-                    ],
-                    [
-                        0.954288,
-                        49.343952
-                    ],
-                    [
-                        0.954038,
-                        49.343876
-                    ],
-                    [
-                        0.949848,
-                        49.344948
-                    ],
-                    [
-                        0.949039,
-                        49.345097
-                    ],
-                    [
-                        0.948635,
-                        49.345103
-                    ],
-                    [
-                        0.948094,
-                        49.345219
-                    ],
-                    [
-                        0.948208,
-                        49.345533
-                    ],
-                    [
-                        0.947698,
-                        49.345618
-                    ],
-                    [
-                        0.944342,
-                        49.346452
-                    ],
-                    [
-                        0.943624,
-                        49.346692
-                    ],
-                    [
-                        0.943112,
-                        49.346706
-                    ],
-                    [
-                        0.94144,
-                        49.347152
-                    ],
-                    [
-                        0.940219,
-                        49.347428
-                    ],
-                    [
-                        0.939447,
-                        49.347662
-                    ],
-                    [
-                        0.939222,
-                        49.347764
-                    ],
-                    [
-                        0.939033,
-                        49.347798
-                    ]
-                ]
-            },
-            "properties": {
-                "link": "/revmrn-3#traversée-de-moulineaux",
-                "name": "Moulineaux Ouest",
-                "line": 3,
-                "status": "postponed",
-                "type": "aucun",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        0.939045,
-                        49.347811
-                    ],
-                    [
-                        0.939172,
-                        49.347916
-                    ],
-                    [
-                        0.939282,
-                        49.348099
-                    ],
-                    [
-                        0.939557,
-                        49.348984
-                    ],
-                    [
-                        0.9397,
-                        49.349766
-                    ],
-                    [
-                        0.939766,
-                        49.349834
-                    ],
-                    [
-                        0.939867,
-                        49.349868
-                    ],
-                    [
-                        0.938606,
-                        49.350081
-                    ],
-                    [
-                        0.937221,
-                        49.350236
-                    ],
-                    [
-                        0.936738,
-                        49.350288
-                    ],
-                    [
-                        0.936455,
-                        49.350352
-                    ],
-                    [
-                        0.936295,
-                        49.350408
-                    ],
-                    [
-                        0.936219,
-                        49.350522
-                    ],
-                    [
-                        0.935386,
-                        49.350704
-                    ],
-                    [
-                        0.933789,
-                        49.351158
-                    ],
-                    [
-                        0.933566,
-                        49.350961
-                    ],
-                    [
-                        0.93345,
-                        49.350975
-                    ]
-                ]
-            },
-            "properties": {
-                "link": "/revmrn-3#la-bouille",
-                "name": "La Bouille",
-                "line": 3,
-                "status": "postponed",
-                "type": "aucun",
-                "quality": "unsatisfactory"
-            }
-        }
-    ]
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.088761,
+            49.439056
+          ],
+          [
+            1.08744,
+            49.436976
+          ],
+          [
+            1.087266,
+            49.437004
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Pont jeanne d'Arc",
+        "status": "postponed",
+        "type": "bandes-cyclables",
+        "link": "/revmrn-3#pont-jeanne-darc",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.087307,
+            49.436991
+          ],
+          [
+            1.087184,
+            49.436788
+          ],
+          [
+            1.0872,
+            49.436625
+          ],
+          [
+            1.086485,
+            49.435427
+          ],
+          [
+            1.086354,
+            49.435454
+          ],
+          [
+            1.086129,
+            49.435189
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Avenue Jacques Cartier",
+        "status": "postponed",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.086122,
+            49.435185
+          ],
+          [
+            1.086073,
+            49.435103
+          ],
+          [
+            1.086106,
+            49.435009
+          ],
+          [
+            1.085835,
+            49.434679
+          ],
+          [
+            1.085622,
+            49.434323
+          ],
+          [
+            1.084873,
+            49.433123
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Avenue de Bretagne Nord",
+        "status": "postponed",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.084876,
+            49.433121
+          ],
+          [
+            1.084728,
+            49.432904
+          ],
+          [
+            1.08428,
+            49.432498
+          ],
+          [
+            1.08357,
+            49.432093
+          ],
+          [
+            1.0826799,
+            49.4317667
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Avenue de Bretagne Centre",
+        "status": "done",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
+        "quality": "satisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "line": 3,
+        "name": "Avenue de Bretagne Sud",
+        "status": "done",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
+        "quality": "satisfactory"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.0826631,
+            49.431763
+          ],
+          [
+            1.0828423,
+            49.4315044
+          ],
+          [
+            1.0812158,
+            49.4310366
+          ],
+          [
+            1.0794217,
+            49.4305828
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.0794025,
+            49.4305752
+          ],
+          [
+            1.079284,
+            49.430473
+          ],
+          [
+            1.078744,
+            49.430335
+          ],
+          [
+            1.078668,
+            49.430402
+          ],
+          [
+            1.078561,
+            49.430503
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rond-Point des Harkis",
+        "status": "done",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#avenue-jacques-cartier-avenue-de-bretagne",
+        "quality": "satisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.078539,
+            49.430503
+          ],
+          [
+            1.070581,
+            49.428533
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Avenue de Caen",
+        "status": "planned",
+        "type": "bandes-cyclables",
+        "link": "/revmrn-3#avenue-de-caen",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.070481,
+            49.428534
+          ],
+          [
+            1.070264,
+            49.428573
+          ],
+          [
+            1.059828,
+            49.426051
+          ],
+          [
+            1.059593,
+            49.426017
+          ],
+          [
+            1.059176,
+            49.425938
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Avenue Jean Jaurès Est",
+        "status": "done",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#avenue-jean-jaurès",
+        "quality": "satisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.059149,
+            49.425927
+          ],
+          [
+            1.0576,
+            49.425536
+          ],
+          [
+            1.056111,
+            49.425154
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Avenue Jean Jaurès Ouest",
+        "status": "planned",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#avenue-jean-jaurès",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.056104,
+            49.425152
+          ],
+          [
+            1.055672,
+            49.424856
+          ],
+          [
+            1.054683,
+            49.423903
+          ],
+          [
+            1.052546,
+            49.421903
+          ],
+          [
+            1.052029,
+            49.421517
+          ],
+          [
+            1.051879,
+            49.421451
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Avenue des Alliés",
+        "status": "planned",
+        "type": "bandes-cyclables",
+        "link": "/revmrn-3#avenue-des-alliés",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.051837,
+            49.421427
+          ],
+          [
+            1.051654,
+            49.421223
+          ],
+          [
+            1.051254,
+            49.420997
+          ],
+          [
+            1.050837,
+            49.421127
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rond-Point des Alliés",
+        "status": "planned",
+        "type": "aucun",
+        "link": "/revmrn-3#avenue-des-alliés",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.050763,
+            49.42113
+          ],
+          [
+            1.049537,
+            49.419914
+          ],
+          [
+            1.048485,
+            49.419032
+          ],
+          [
+            1.046885,
+            49.417522
+          ],
+          [
+            1.043987,
+            49.415054
+          ],
+          [
+            1.043978,
+            49.414827
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rue Gay-Lussac",
+        "status": "planned",
+        "type": "aucun",
+        "link": "/revmrn-3#avenue-gay-lussac",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.04395,
+            49.414808
+          ],
+          [
+            1.043638,
+            49.414758
+          ],
+          [
+            1.043474,
+            49.414566
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rond-Point Brossolette Nord-Ouest",
+        "status": "planned",
+        "type": "bandes-cyclables",
+        "link": "/revmrn-3#avenue-gay-lussac",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.043485,
+            49.414555
+          ],
+          [
+            1.04348,
+            49.414327
+          ],
+          [
+            1.043989,
+            49.414021
+          ],
+          [
+            1.044289,
+            49.414007
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rond-Point Brossolette Sud-Ouest",
+        "status": "planned",
+        "type": "bandes-cyclables",
+        "link": "/revmrn-3#avenue-gay-lussac",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.044306,
+            49.414014
+          ],
+          [
+            1.044563,
+            49.414096
+          ],
+          [
+            1.044809,
+            49.414292
+          ],
+          [
+            1.044782,
+            49.414494
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rond-Point Brossolette Sud-Est",
+        "status": "planned",
+        "type": "bandes-cyclables",
+        "link": "/revmrn-3#avenue-gay-lussac",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.044787,
+            49.414498
+          ],
+          [
+            1.044662,
+            49.414683
+          ],
+          [
+            1.044224,
+            49.414858
+          ],
+          [
+            1.043989,
+            49.414826
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rond-Point Brossolette Nord-Est",
+        "status": "planned",
+        "type": "bandes-cyclables",
+        "link": "/revmrn-3#avenue-gay-lussac",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.044254,
+            49.413969
+          ],
+          [
+            1.044164,
+            49.413809
+          ],
+          [
+            1.041615,
+            49.411444
+          ],
+          [
+            1.039481,
+            49.409474
+          ],
+          [
+            1.038756,
+            49.408414
+          ],
+          [
+            1.038912,
+            49.408052
+          ],
+          [
+            1.038549,
+            49.407833
+          ],
+          [
+            1.038278,
+            49.407883
+          ],
+          [
+            1.03763,
+            49.407462
+          ],
+          [
+            1.036918,
+            49.406696
+          ],
+          [
+            1.035169,
+            49.404344
+          ],
+          [
+            1.034897,
+            49.404159
+          ],
+          [
+            1.033694,
+            49.402399
+          ],
+          [
+            1.033668,
+            49.401591
+          ],
+          [
+            1.034448,
+            49.399787
+          ],
+          [
+            1.033006,
+            49.399273
+          ],
+          [
+            1.031363,
+            49.398979
+          ],
+          [
+            1.030858,
+            49.3986
+          ],
+          [
+            1.031492,
+            49.397312
+          ],
+          [
+            1.031414,
+            49.396983
+          ],
+          [
+            1.031026,
+            49.396571
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Sud III",
+        "status": "done",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#avenue-du-général-leclerc-sud-3",
+        "quality": "satisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.030787,
+            49.396596
+          ],
+          [
+            1.029014,
+            49.397578
+          ],
+          [
+            1.027917,
+            49.397887
+          ],
+          [
+            1.027259,
+            49.398344
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rue de la Voute",
+        "status": "postponed",
+        "type": "aucun",
+        "link": "/revmrn-3#traversée-de-petit-couronne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.027163,
+            49.398371
+          ],
+          [
+            1.025669,
+            49.396815
+          ],
+          [
+            1.024414,
+            49.39552
+          ],
+          [
+            1.023585,
+            49.394038
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rue Aristide Briand Nord",
+        "status": "postponed",
+        "type": "aucun",
+        "link": "/revmrn-3#traversée-de-petit-couronne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.023627,
+            49.393983
+          ],
+          [
+            1.022278,
+            49.394349
+          ],
+          [
+            1.021409,
+            49.392759
+          ],
+          [
+            1.02058,
+            49.390938
+          ],
+          [
+            1.019923,
+            49.389613
+          ],
+          [
+            1.019098,
+            49.388374
+          ],
+          [
+            1.018859,
+            49.387587
+          ],
+          [
+            1.018507,
+            49.387038
+          ],
+          [
+            1.018325,
+            49.386324
+          ],
+          [
+            1.016933,
+            49.385438
+          ],
+          [
+            1.016062,
+            49.383846
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Chemin Petit-Couronne",
+        "status": "postponed",
+        "type": "aucun",
+        "link": "/revmrn-3#traversée-de-petit-couronne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.016082,
+            49.383833
+          ],
+          [
+            1.019238,
+            49.383227
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Boulevard Cordonnier",
+        "status": "postponed",
+        "type": "aucun",
+        "link": "/revmrn-3#traversée-de-petit-couronne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.019201,
+            49.383208
+          ],
+          [
+            1.014258,
+            49.370966
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Port de Rouen",
+        "status": "done",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#liaison-petit-couronne-grand-couronne",
+        "quality": "satisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.014235,
+            49.370956
+          ],
+          [
+            1.014172,
+            49.370906
+          ],
+          [
+            1.015,
+            49.370507
+          ],
+          [
+            1.015878,
+            49.37033
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rue Sonopa",
+        "status": "done",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#liaison-petit-couronne-grand-couronne",
+        "quality": "satisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.015875,
+            49.370315
+          ],
+          [
+            1.015493,
+            49.369352
+          ],
+          [
+            1.015191,
+            49.368567
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rue Aristide Briand Sud",
+        "status": "planned",
+        "type": "bidirectionnelle",
+        "link": "/revmrn-3#traversée-de-grand-couronne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.015187,
+            49.368556
+          ],
+          [
+            1.013991,
+            49.365656
+          ],
+          [
+            1.013633,
+            49.364766
+          ],
+          [
+            1.013544,
+            49.364279
+          ],
+          [
+            1.013317,
+            49.363933
+          ],
+          [
+            1.012694,
+            49.36246
+          ],
+          [
+            1.012362,
+            49.361705
+          ],
+          [
+            1.012196,
+            49.361583
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Avenue du Général Leclerc",
+        "status": "planned",
+        "type": "aucun",
+        "link": "/revmrn-3#traversée-de-grand-couronne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.012189,
+            49.361581
+          ],
+          [
+            1.010188,
+            49.359629
+          ],
+          [
+            1.009747,
+            49.35899
+          ],
+          [
+            1.009028,
+            49.358219
+          ],
+          [
+            1.00884,
+            49.358067
+          ],
+          [
+            1.008007,
+            49.357136
+          ],
+          [
+            1.007141,
+            49.356158
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Rue Georges Clémenceau",
+        "status": "postponed",
+        "type": "aucun",
+        "link": "/revmrn-3#traversée-de-grand-couronne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.007013,
+            49.356092
+          ],
+          [
+            1.003713,
+            49.354316
+          ]
+        ]
+      },
+      "properties": {
+        "line": 3,
+        "name": "Avenue Jean Jaurès",
+        "status": "postponed",
+        "type": "aucun",
+        "link": "/revmrn-3#traversée-de-grand-couronne",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.003526,
+            49.354349
+          ],
+          [
+            1.003203,
+            49.355012
+          ],
+          [
+            1.002894,
+            49.355149
+          ],
+          [
+            1.001559,
+            49.355918
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Boulevard du Rouvray",
+        "line": 3,
+        "status": "done",
+        "type": "bilaterale",
+        "link": "/revmrn-3#traversée-de-grand-couronne",
+        "quality": "satisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            1.001382,
+            49.355826
+          ],
+          [
+            1.001136,
+            49.355506
+          ],
+          [
+            1.000686,
+            49.35497
+          ],
+          [
+            1.000131,
+            49.353945
+          ],
+          [
+            0.998844,
+            49.352685
+          ],
+          [
+            0.99661,
+            49.351486
+          ],
+          [
+            0.993653,
+            49.349647
+          ],
+          [
+            0.993112,
+            49.349221
+          ],
+          [
+            0.992191,
+            49.348777
+          ]
+        ]
+      },
+      "properties": {
+        "name": "Rue de Bas",
+        "line": 3,
+        "status": "done",
+        "type": "voie-verte",
+        "link": "/revmrn-3#traversée-de-grand-couronne",
+        "quality": "satisfactory"
+      },
+      "id": 1
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.992191,
+            49.348782
+          ],
+          [
+            0.990364,
+            49.350187
+          ]
+        ]
+      },
+      "properties": {
+        "link": "/revmrn-3#traversée-de-grand-couronne",
+        "name": "Boulevard du Fossé Blondel",
+        "line": 3,
+        "status": "done",
+        "type": "voie-verte",
+        "quality": "satisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.990329,
+            49.350182
+          ],
+          [
+            0.989999,
+            49.350196
+          ],
+          [
+            0.989873,
+            49.350004
+          ],
+          [
+            0.989549,
+            49.349839
+          ],
+          [
+            0.989156,
+            49.349107
+          ],
+          [
+            0.98853,
+            49.348658
+          ],
+          [
+            0.984384,
+            49.346383
+          ],
+          [
+            0.983935,
+            49.346246
+          ],
+          [
+            0.979323,
+            49.345436
+          ],
+          [
+            0.979154,
+            49.345285
+          ]
+        ]
+      },
+      "properties": {
+        "link": "/revmrn-3#traversée-de-grand-couronne",
+        "name": "Boulevard du Grand Aulnay",
+        "line": 3,
+        "status": "done",
+        "type": "voie-verte",
+        "quality": "satisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.97857,
+            49.345089
+          ],
+          [
+            0.978609,
+            49.345023
+          ],
+          [
+            0.978921,
+            49.344922
+          ],
+          [
+            0.979023,
+            49.344755
+          ],
+          [
+            0.979135,
+            49.344467
+          ],
+          [
+            0.979145,
+            49.344287
+          ],
+          [
+            0.979089,
+            49.344172
+          ],
+          [
+            0.978935,
+            49.344012
+          ],
+          [
+            0.978756,
+            49.343951
+          ],
+          [
+            0.974672,
+            49.343242
+          ],
+          [
+            0.972489,
+            49.343182
+          ],
+          [
+            0.970479,
+            49.343345
+          ],
+          [
+            0.969939,
+            49.343306
+          ],
+          [
+            0.966371,
+            49.342945
+          ],
+          [
+            0.963322,
+            49.342675
+          ],
+          [
+            0.961722,
+            49.342654
+          ],
+          [
+            0.959709,
+            49.34258
+          ]
+        ]
+      },
+      "properties": {
+        "link": "/revmrn-3#traversée-de-moulineaux",
+        "name": "Moulineaux Est",
+        "line": 3,
+        "status": "postponed",
+        "type": "voie-verte",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.959693,
+            49.342573
+          ],
+          [
+            0.958487,
+            49.342741
+          ],
+          [
+            0.955463,
+            49.343403
+          ],
+          [
+            0.955253,
+            49.343434
+          ],
+          [
+            0.955369,
+            49.343927
+          ],
+          [
+            0.955172,
+            49.343969
+          ],
+          [
+            0.954758,
+            49.343983
+          ],
+          [
+            0.954288,
+            49.343952
+          ],
+          [
+            0.954038,
+            49.343876
+          ],
+          [
+            0.949848,
+            49.344948
+          ],
+          [
+            0.949039,
+            49.345097
+          ],
+          [
+            0.948635,
+            49.345103
+          ],
+          [
+            0.948094,
+            49.345219
+          ],
+          [
+            0.948208,
+            49.345533
+          ],
+          [
+            0.947698,
+            49.345618
+          ],
+          [
+            0.944342,
+            49.346452
+          ],
+          [
+            0.943624,
+            49.346692
+          ],
+          [
+            0.943112,
+            49.346706
+          ],
+          [
+            0.94144,
+            49.347152
+          ],
+          [
+            0.940219,
+            49.347428
+          ],
+          [
+            0.939447,
+            49.347662
+          ],
+          [
+            0.939222,
+            49.347764
+          ],
+          [
+            0.939033,
+            49.347798
+          ]
+        ]
+      },
+      "properties": {
+        "link": "/revmrn-3#traversée-de-moulineaux",
+        "name": "Moulineaux Ouest",
+        "line": 3,
+        "status": "postponed",
+        "type": "aucun",
+        "quality": "unsatisfactory"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            0.939045,
+            49.347811
+          ],
+          [
+            0.939172,
+            49.347916
+          ],
+          [
+            0.939282,
+            49.348099
+          ],
+          [
+            0.939557,
+            49.348984
+          ],
+          [
+            0.9397,
+            49.349766
+          ],
+          [
+            0.939766,
+            49.349834
+          ],
+          [
+            0.939867,
+            49.349868
+          ],
+          [
+            0.938606,
+            49.350081
+          ],
+          [
+            0.937221,
+            49.350236
+          ],
+          [
+            0.936738,
+            49.350288
+          ],
+          [
+            0.936455,
+            49.350352
+          ],
+          [
+            0.936295,
+            49.350408
+          ],
+          [
+            0.936219,
+            49.350522
+          ],
+          [
+            0.935386,
+            49.350704
+          ],
+          [
+            0.933789,
+            49.351158
+          ],
+          [
+            0.933566,
+            49.350961
+          ],
+          [
+            0.93345,
+            49.350975
+          ]
+        ]
+      },
+      "properties": {
+        "link": "/revmrn-3#la-bouille",
+        "name": "La Bouille",
+        "line": 3,
+        "status": "postponed",
+        "type": "aucun",
+        "quality": "unsatisfactory"
+      }
+    }
+  ]
 }
