@@ -16,9 +16,7 @@ L'itinéraire :line-link{line=4} débute à l'ouest au niveau d'un chemin situé
 
 Plus à l'est, l'itinéraire se poursuit par la rue John Fitzgerald Kennedy, puis la rue du Madrillet. Sur ce tronçon, il n'existe aucun aménagement cyclable jusqu'à l'orée du bois. 
 
-::banner{type="postponed"}
-L'association Sabine n'a pas connaissance de projet d'aménagement concernant ce tronçon.
-::
+Il existe un projet d'aménagement cyclable prévoyant des pistes cyclables bilatérales le long de l'avenue Jean Jaurès, puis un piste bidirectionnelle sur la rue John Fitzgérald Kennedy et sur la rue du Madrillet jusq'à rejoindre la piste existante à la sortie de l'agglomération.
 
 Au delà, sur la partie est de la rue du Madrillet, sur l'avenue Marcel Cavelier et sur l'avenue de l'Université avant la rue de la Mare Sansoure, l'itinéraire est implanté sous la forme d'une piste bidirectionnelle.
 

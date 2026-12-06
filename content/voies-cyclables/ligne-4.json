@@ -379,6 +379,82 @@
                 "type": "LineString",
                 "coordinates": [
                     [
+                        1.066255,
+                        49.386717
+                    ],
+                    [
+                        1.070795,
+                        49.385286
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 4,
+                "name": "Avenue de l'Université Est 3",
+                "status": "postponed",
+                "type": "bilaterale",
+                "link": "/revmrn-4#traversée-de-saint-etienne-du-rouvray",
+                "quality": "unsatisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        1.059694,
+                        49.388513
+                    ],
+                    [
+                        1.06014,
+                        49.388532
+                    ],
+                    [
+                        1.061767,
+                        49.388087
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 4,
+                "name": "Avenue de l'Université Est 1",
+                "status": "postponed",
+                "type": "bilaterale",
+                "link": "/revmrn-4#traversée-de-saint-etienne-du-rouvray",
+                "quality": "unsatisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        1.061811,
+                        49.388067
+                    ],
+                    [
+                        1.06624,
+                        49.386717
+                    ]
+                ]
+            },
+            "properties": {
+                "line": 4,
+                "name": "Avenue de l'Université Est 2",
+                "status": "postponed",
+                "type": "bilaterale",
+                "link": "/revmrn-4#traversée-de-saint-etienne-du-rouvray",
+                "quality": "unsatisfactory"
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
                         1.070888,
                         49.38527
                     ],
@@ -512,82 +588,5 @@
                 "link": "/revmrn-4#traversée-de-saint-etienne-du-rouvray",
                 "quality": "satisfactory"
             }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.066255,
-                        49.386717
-                    ],
-                    [
-                        1.070795,
-                        49.385286
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 4,
-                "name": "Avenue de l'Université Est 3",
-                "status": "postponed",
-                "type": "bilaterale",
-                "link": "/revmrn-4#traversée-de-saint-etienne-du-rouvray",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.059694,
-                        49.388513
-                    ],
-                    [
-                        1.06014,
-                        49.388532
-                    ],
-                    [
-                        1.061767,
-                        49.388087
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 4,
-                "name": "Avenue de l'Université Est 1",
-                "status": "postponed",
-                "type": "bilaterale",
-                "link": "/revmrn-4#traversée-de-saint-etienne-du-rouvray",
-                "quality": "unsatisfactory"
-            }
-        },
-        {
-            "type": "Feature",
-            "geometry": {
-                "type": "LineString",
-                "coordinates": [
-                    [
-                        1.061811,
-                        49.388067
-                    ],
-                    [
-                        1.06624,
-                        49.386717
-                    ]
-                ]
-            },
-            "properties": {
-                "line": 4,
-                "name": "Avenue de l'Université Est 2",
-                "status": "postponed",
-                "type": "bilaterale",
-                "link": "/revmrn-4#traversée-de-saint-etienne-du-rouvray",
-                "quality": "unsatisfactory"
-            }
-        }
-    ]
+        }    ]
 }
