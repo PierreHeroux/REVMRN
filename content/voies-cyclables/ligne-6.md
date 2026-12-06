@@ -76,7 +76,10 @@ panoramax: seq=460307e6-b56c-479a-9532-c05c0be408d7;pic=8a804a79-cd56-4330-a5b3-
 
 L'itinéraire suit ensuite le boulevard Lénine en rive ouest jusqu'à la rue Désiré Granet. Il existe un aménagement sous la forme d'une piste bidirectionnelle peu qualitative (largeur insuffisante, entretien, proximité avec un trafic important avec de nombreux poids lourds).
 
-Il existe un projet de reprise de l'aménagement.
+::banner{type="wip"}
+Des travaux ont actuellement cours pour la reprise de l'aménagement.
+::
+
 
 ::content-image
 ---

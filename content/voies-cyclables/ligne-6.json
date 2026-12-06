@@ -778,7 +778,7 @@
       "properties": {
         "line": 6,
         "name": "Boulevard Lénine",
-        "status": "planned",
+        "status": "wip",
         "type": "bidirectionnelle",
         "link": "/revmrn-6#boulevard-lénine",
         "quality": "unsatisfactory"
